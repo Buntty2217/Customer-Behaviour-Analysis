@@ -51,8 +51,9 @@ Customer-Shopping-Behaviour/
 │
 ├── Customer shopping Behaviour.pbix
 ├── Dataset
-├── Dashboard Screenshots
+├── SQL Analysis
 ├── README.md
+|___Customer Shopping Behaviour Dashboard
 ```
 
 ---
@@ -132,9 +133,9 @@ This project is for educational and portfolio purposes.
 
 ## 👨‍💻 Author
 
-**Venkata Sravan**
+**Gorantla Venkata Sravan**
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourprofile
+- GitHub: https://github.com/Buntty2217
+- LinkedIn: https://www.linkedin.com/in/sravan-gorantla-604868371?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
 
 ⭐ If you found this project useful, consider giving it a star!
