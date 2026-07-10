@@ -68,18 +68,6 @@ Customer-Shopping-Behaviour/
 
 ---
 
-## 📷 Dashboard Preview
-
-> Add screenshots of your dashboard here.
-
-Example:
-
-```
-Dashboard_Screenshot.png
-```
-
----
-
 ## 🚀 How to Use
 
 1. Clone this repository.
