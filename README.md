@@ -85,7 +85,7 @@ Dashboard_Screenshot.png
 1. Clone this repository.
 
 ```bash
-git clone https://github.com/yourusername/customer-shopping-behaviour.git
+git clone https://github.com/Buntty2217/customer-shopping-behaviour.git
 ```
 
 2. Open the `.pbix` file using **Power BI Desktop**.
