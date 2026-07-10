@@ -23,11 +23,11 @@ The goal is to transform raw shopping data into meaningful business insights tha
 
 ## 🛠️ Tools & Technologies
 
-- **Power BI Desktop**
-- Power Query
+- Power BI Desktop
+- SQL Analysis
 - DAX (Data Analysis Expressions)
 - Data Modeling
-- Excel/CSV Dataset
+- Jupter Python Notebook 
 
 ---
 
